@@ -1,4 +1,28 @@
 {
     "editor.formatOnSave": true,
-    "files.autoSave": "afterDelay"
+    "files.autoSave": "afterDelay",
+    "chat.agent.thinking.collapsedTools": "all",
+    "chat.checkpoints.showFileChanges": true,
+    "chat.customAgentInSubagent.enabled": true,
+    "chat.editor.wordWrap": "on",
+    "chat.instructionsFilesLocations": {
+        "/mnt/aether_vault/omni-stack/AGENTS.md": true
+    },
+    "chat.math.enabled": true,
+    "chat.mcp.access": "all",
+    "chat.mcp.assisted.nuget.enabled": true,
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": true,
+        "windsurf": true,
+        "cursor-workspace": true,
+        "cursor-global": true
+    },
+    "chat.mcp.gallery.enabled": true,
+    "chat.renderRelatedFiles": true,
+    "chat.tools.edits.autoApprove": {
+        "**/.vscode/*.json": true
+    },
+    "inlineChat.notebookAgent": true,
+    "inlineChat.enableV2": true,
+    "chat.useNestedAgentsMdFiles": true
 }
