@@ -1,0 +1,16 @@
+name: SentinelAI-NotionMCP
+id: ari:cloud:compass:98f239cf-fa04-4e2c-9e89-76b3496a9eb7:component/a3221818-8bba-4a60-9c87-7791b8e38c12/26d3d169-c6fe-49bc-be11-ef5e06c7c14b
+description: Official Notion MCP Server
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/Omniversal-Media-LLC/SentinelAI-NotionMCP
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
